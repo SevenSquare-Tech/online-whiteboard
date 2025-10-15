@@ -8,6 +8,8 @@ A Realtime Collaborative Whiteboard Application enables users to draw, write, an
 
 In an era where remote work and virtual classrooms have become the norm, the need for effective collaborative tools is more pressing than ever. Traditional whiteboards, while useful, fall short in a digital-first world. The Realtime Collaborative Whiteboard Application addresses this gap by offering a versatile, user-friendly solution that allows multiple users to collaborate simultaneously from different locations. Whether for business meetings, online classes, or creative sessions, this application enhances productivity and engagement.
 
+[Here’s the Full Guide to Build a Real-Time Online Whiteboard with NodeJs & ReactJs.](https://www.sevensquaretech.com/develop-real-time-online-whiteboard-node-react-github-code/)
+
 ## 🛠️ Tech Stack
 
 - **Frontend:**
